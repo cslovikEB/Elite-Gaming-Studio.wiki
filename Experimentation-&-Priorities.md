@@ -6,7 +6,7 @@ Ways that we can experiment and really test if these strategies are going to wor
 
 ***
 
-**## Priorities:**
+## **Priorities:**
 * Create our first game
 * Make a niche game
 * Contract work for indie-friendly publishers
