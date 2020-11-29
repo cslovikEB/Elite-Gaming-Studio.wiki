@@ -1,6 +1,6 @@
 ## **Company Name:**
 
-# **_Elite Gaming Studio_**
+### **_Elite Gaming Studio_**
 
 ***
 
