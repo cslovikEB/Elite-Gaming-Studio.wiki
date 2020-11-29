@@ -1,9 +1,11 @@
-**Company Name:** Elite Gaming Studio
+## **Company Name:**
+
+Elite Gaming Studio
 
 ***
 
 
-**Long Term Vision Statement:** 
+## **Long Term Vision Statement:** 
 
 The goals of Elite Gaming Studio are to create a fun and enjoyable environment for all different types of people, from all different walks of life. We want to ensure first and foremost that all people are treated equally, and represented equally in all games. We strive to ensure that all peoples are enjoying all the games that are created. We strive to ensure that games are developed from multiple different genres of titles in order to ensure that there is a game for everyone. We strive to ensure that we are consistently giving people a new perspective of fun. Not only do we attempt to appeal to existing gamers, but we also attempt to show new faces to the gaming scene the enjoyment that comes from different styles of games. 
 The original idea for Elite Gaming Studio came from a group of friends that all wanted to be able to express their own designs of games, without having to explain the concepts to others.  They wanted to be able to create their own ideas, and be able to show the enjoyment of video games to everyone involved rather than just the traditional gamers. Because of this, they created their own gaming studio and began developing games that were not only enjoyable to play, but also encompassing all backgrounds. 
@@ -13,7 +15,7 @@ The purpose of Elite Gaming Studio is to give individuals a new perspective of f
 
 ***
 
-**External Opportunities that Exist:**
+## **External Opportunities that Exist:**
 
 A good company to co-market would be Sony Interactive Entertainment, since the release of the PS5, their popularity has been increasing over the years. Sony Interactive Entertainment is a huge company with many variables as well, but I want to focus specifically in gaming. We can collaborate in making specific games for their exclusives, similar to how Last of Us and Uncharted
 
@@ -22,7 +24,7 @@ https://www.sie.com/en/index.html
 
 ***
 
-**Teams:**
+## **Teams:**
 
 **Cooper Slovik**
 
@@ -48,14 +50,14 @@ Jose is a student at CSU East Bay and is an important contributor to Elite Gamin
 
 ***
 
-**Strategy**
+## **Strategy**
 
 Our first strategy goal is to make our first game to gain the experience and process of producing a game as an independent game studio. The next strategy goal will be to make a game that fills in a niche market that has not been established before or take a new spin on a well-known genre. We use the amount sold and revenue from each game to measure the success of our games. One potential competitor we like to have a look at is Maschinen-Mensch, the creator of the game Curious Expedition. They released their first game in 2014, but they made small amounts of money from game sales until they decided to give the game away for free on a weekend, according to their blog post on Codecks. We learned from this case study that selling indie games is not profitable at the start. To maximize the potential of our company, we need to have day jobs and work on this company as a side hobby for up to five years or when one of our games becomes popular. We also have some thoughts about contracting work for publishers that contract to small indie game studios.
 
 
 ***
 
-**Slogan:**
+## **Slogan:**
 
 _A new perspective of fun._
 
