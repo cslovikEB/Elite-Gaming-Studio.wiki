@@ -57,7 +57,7 @@ Our first strategy goal is to make our first game to gain the experience and pro
 
 **Slogan:**
 
-A new perspective of fun.
+_A new perspective of fun._
 
 
 
